@@ -32,9 +32,9 @@ int main(int argc, char** argv) {
 
     std::vector<int> A, B, C;
     int N = 0;
-    
+
     readMatrix(argv[1], A, N, rank);
-    
+
     if (rank == 0) {
         std::ifstream in(argv[2]);
         int temp_N;
@@ -45,6 +45,8 @@ int main(int argc, char** argv) {
         }
         B.resize(N * N);
         for (int i = 0; i < N * N; ++i) in >> B[i];
+    } else {
+        B.resize(N * N);
     }
     MPI_Bcast(B.data(), N * N, MPI_INT, 0, MPI_COMM_WORLD);
 
@@ -63,7 +65,7 @@ int main(int argc, char** argv) {
                 0, MPI_COMM_WORLD);
 
     MPI_Barrier(MPI_COMM_WORLD);
-    double start = MPI_Wtime(); // Правильный замер для MPI
+    double start = MPI_Wtime();
 
     for (int i = 0; i < rows_per_proc; ++i) {
         for (int j = 0; j < N; ++j) {
