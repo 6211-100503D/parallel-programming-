@@ -23,13 +23,15 @@
 │ ├── main.cpp
 │ ├── generate.py
 │ ├── verify.py
+│ ├── plot.py
 │ ├── graph_time.png
 │ ├── graph_speedup.png
 │ └── README.md
 │
 ├── lab3/ # MPI
 │ ├── main.cpp
-│ ├── verify.py
+│ ├── benchmark.py
+│ ├── plot_graphs.py
 │ ├── graph_time_mpi.png
 │ ├── graph_speedup_mpi.png
 │ └── README.md
