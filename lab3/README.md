@@ -38,3 +38,31 @@ Ubuntu 24.04 (WSL2), MPICH 4.3.2, GCC.
 
 ### Ускорение
 ![Speedup](graph_speedup_mpi.png)
+
+## Запуск на суперкомпьютере СГАУ
+
+Задание запускалось через планировщик SLURM на кластере `sk.ssau.ru` (узел n249).
+
+### SLURM-скрипт (run_bench.sh)
+```bash
+#!/bin/bash
+#SBATCH --job-name=lab3_bench
+#SBATCH --time=01:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --output=bench_result.txt
+
+module load intel/mpi4
+
+SIZES="200 400 800 1200 1600 2000"
+PROCS="1 2 4 8"
+
+for N in $SIZES; do
+    python3 gen.py $N
+    for P in $PROCS; do
+        if [ $P -le $SLURM_NTASKS ]; then
+            echo "=== N=$N, procs=$P ==="
+            srun -n $P ./lab3_mpi A.txt B.txt result.txt 2>&1 | grep RESULT_CSV
+        fi
+    done
+done
