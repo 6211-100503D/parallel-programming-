@@ -41,9 +41,10 @@ Ubuntu 24.04 (WSL2), MPICH 4.3.2, GCC.
 
 ## Запуск на суперкомпьютере СГАУ
 
-Задание запускалось через планировщик SLURM на кластере `sk.ssau.ru` (узел n249).
+Задание запускалось через планировщик SLURM на кластере `sk.ssau.ru` (узел n246). Общее время выполнения: 2 минуты 6 секунд.
 
 ### SLURM-скрипт (run_bench.sh)
+
 ```bash
 #!/bin/bash
 #SBATCH --job-name=lab3_bench
@@ -62,7 +63,7 @@ for N in $SIZES; do
     for P in $PROCS; do
         if [ $P -le $SLURM_NTASKS ]; then
             echo "=== N=$N, procs=$P ==="
-            srun -n $P ./lab3_mpi A.txt B.txt result.txt 2>&1 | grep RESULT_CSV
+            mpirun -n $P ./lab3_mpi A.txt B.txt result.txt 2>&1 | grep RESULT_CSV
         fi
     done
 done
