@@ -43,19 +43,29 @@
 │   └── .gitkeep
 │
 ├── lab4/  # CUDA
+│   ├── main.cu
+│   ├── generate.py
+│   ├── verify.py
+│   ├── benchmark.py
+│   ├── plot_graphs.py
+│   ├── graph_time_cuda.png
+│   ├── graph_speedup_cuda.png
+│   ├── graph_overhead_cuda.png
+│   ├── README.md
+│   └── .gitkeep
 │
-├── lab5/  # Фрактал Мандельброта (std::thread)
-│   ├── main.cpp                # главная программа
-│   ├── mandelbrotSerial.cpp    # последовательная версия
-│   ├── mandelbrotThread.cpp    # параллельная версия (std::thread)
-│   ├── writePPMImage.cpp       # запись PPM
-│   ├── CycleTimer.h            # замер времени
-│   ├── benchmark.py            # замеры на разных потоках/режимах
-│   ├── plot_graphs.py          # 3 графика (block, rr, compare)
-│   ├── graph_block_speedup.png # ускорение block (view 1 vs 2)
-│   ├── graph_rr_speedup.png    # ускорение rr (view 1 vs 2)
-│   ├── graph_compare.png       # block vs rr (view 1)
-│   ├── README.md               # отчёт по лабе
+├── lab5/  # Фрактал Мандельброта
+│   ├── main.cpp
+│   ├── mandelbrotSerial.cpp
+│   ├── mandelbrotThread.cpp
+│   ├── writePPMImage.cpp
+│   ├── CycleTimer.h
+│   ├── benchmark.py
+│   ├── plot_graphs.py
+│   ├── graph_block_speedup.png
+│   ├── graph_rr_speedup.png
+│   ├── graph_compare.png
+│   ├── README.md
 │   └── .gitkeep
 │   ├── main.cu
 │   ├── generate.py
