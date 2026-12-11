@@ -11,36 +11,46 @@
 
 ## Структура репозитория
 
-```.
-├── lab1/ # Последовательная версия
-│ ├── main.cpp
-│ ├ ── generate.py
-│ ├── verify.py
-│ ├── график.png
-│ └── README.md
+.
+├── lab1/  # Последовательная версия
+│   ├── main.cpp
+│   ├── generate.py
+│   ├── verify.py
+│   ├── graph.png
+│   └── README.md
 │
-├── lab2/ # Параллельная версия (OpenMP)
-│ ├── main.cpp
-│ ├── generate.py
-│ ├── verify.py
-│ ├── plot.py
-│ ├── graph_time.формат PNG
-│ ├── graph_speedup.формат PNG
-│ └── README-файле.МД
+├── lab2/  # Параллельная версия (OpenMP)
+│   ├── main.cpp
+│   ├── generate.py
+│   ├── verify.py
+│   ├── plot.py
+│   ├── graph_time.png
+│   ├── graph_speedup.png
+│   └── README.md
 │
-├── lab3/ # ИМБ
-│ ├── main.cpp # программа умножения (MPI_Wtime + barrier)
-│ ├── benchmark.py # замеры времени на разных размерах/процессах
-│ ├── plot_graphs.py # построение графиков
-│ ├── graph_time_mpi.png # график времени
-│ ├── graph_speedup_mpi.png # график ускорения
-│ ├── hpc_hostname.png # скриншот узла (n246)
-│ ├── hpc_results.png # скриншот результатов запуска
-│ ├── hpc_sacct.png # скриншот sacct (учёт Slurm)
-│ ├── README.md # отчёт по лабе
-│ └── .gitkeep
+├── lab3/  # MPI
+│   ├── main.cpp
+│   ├── benchmark.py
+│   ├── plot_graphs.py
+│   ├── graph_time_mpi.png
+│   ├── graph_speedup_mpi.png
+│   ├── hpc_hostname.png
+│   ├── hpc_results.png
+│   ├── hpc_sacct.png
+│   ├── README.md
+│   └── .gitkeep
 │
-├── lab4/ # CUDA (в разработке)
+├── lab4/  # CUDA
+│   ├── main.cu
+│   ├── generate.py
+│   ├── verify.py
+│   ├── benchmark.py
+│   ├── plot_graphs.py
+│   ├── graph_time_cuda.png
+│   ├── graph_speedup_cuda.png
+│   ├── graph_overhead_cuda.png
+│   ├── README.md
+│   └── .gitkeep
 │
 ├── .gitignore
 └── README.md
