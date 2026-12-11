@@ -8,6 +8,7 @@
 | 2 | Параллельное перемножение | OpenMP | [Отчет](lab2/README.md) |
 | 3 | Параллельное перемножение | MPI | [Отчет](lab3/README.md) |
 | 4 | Параллельное перемножение | CUDA | [Отчет](lab4/README.md) |
+| 5 | Фрактал Мандельброта | std::thread | [Отчет](lab5/README.md) |
 
 ## Структура репозитория
 
@@ -42,6 +43,20 @@
 │   └── .gitkeep
 │
 ├── lab4/  # CUDA
+│
+├── lab5/  # Фрактал Мандельброта (std::thread)
+│   ├── main.cpp                # главная программа
+│   ├── mandelbrotSerial.cpp    # последовательная версия
+│   ├── mandelbrotThread.cpp    # параллельная версия (std::thread)
+│   ├── writePPMImage.cpp       # запись PPM
+│   ├── CycleTimer.h            # замер времени
+│   ├── benchmark.py            # замеры на разных потоках/режимах
+│   ├── plot_graphs.py          # 3 графика (block, rr, compare)
+│   ├── graph_block_speedup.png # ускорение block (view 1 vs 2)
+│   ├── graph_rr_speedup.png    # ускорение rr (view 1 vs 2)
+│   ├── graph_compare.png       # block vs rr (view 1)
+│   ├── README.md               # отчёт по лабе
+│   └── .gitkeep
 │   ├── main.cu
 │   ├── generate.py
 │   ├── verify.py

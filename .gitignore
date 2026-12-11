@@ -1,3 +1,4 @@
 *.txt
 lab3_mpi
 *.o
+*.ppm
