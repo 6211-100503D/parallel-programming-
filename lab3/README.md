@@ -30,3 +30,11 @@ mpiexec -n <кол-во_процессов> ./lab3_mpi A.txt B.txt result.txt
 
 ## Среда
 Ubuntu 24.04 (WSL2), MPICH 4.3.2, GCC.
+
+## Графики
+
+### Время выполнения
+![Time](graph_time_mpi.png)
+
+### Ускорение
+![Speedup](graph_speedup_mpi.png)
