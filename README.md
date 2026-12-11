@@ -14,14 +14,14 @@
 
 ```
 .
-├── lab1/  # Последовательная версия
+├── lab1/
 │   ├── main.cpp
 │   ├── generate.py
 │   ├── verify.py
 │   ├── graph.png
 │   └── README.md
 │
-├── lab2/  # Параллельная версия (OpenMP)
+├── lab2/
 │   ├── main.cpp
 │   ├── generate.py
 │   ├── verify.py
@@ -30,7 +30,7 @@
 │   ├── graph_speedup.png
 │   └── README.md
 │
-├── lab3/  # MPI
+├── lab3/
 │   ├── main.cpp
 │   ├── benchmark.py
 │   ├── plot_graphs.py
@@ -42,7 +42,7 @@
 │   ├── README.md
 │   └── .gitkeep
 │
-├── lab4/  # CUDA
+├── lab4/
 │   ├── main.cu
 │   ├── generate.py
 │   ├── verify.py
@@ -54,7 +54,7 @@
 │   ├── README.md
 │   └── .gitkeep
 │
-├── lab5/  # Фрактал Мандельброта
+├── lab5/
 │   ├── main.cpp
 │   ├── mandelbrotSerial.cpp
 │   ├── mandelbrotThread.cpp
@@ -65,16 +65,6 @@
 │   ├── graph_block_speedup.png
 │   ├── graph_rr_speedup.png
 │   ├── graph_compare.png
-│   ├── README.md
-│   └── .gitkeep
-│   ├── main.cu
-│   ├── generate.py
-│   ├── verify.py
-│   ├── benchmark.py
-│   ├── plot_graphs.py
-│   ├── graph_time_cuda.png
-│   ├── graph_speedup_cuda.png
-│   ├── graph_overhead_cuda.png
 │   ├── README.md
 │   └── .gitkeep
 │
